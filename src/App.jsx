@@ -199,7 +199,7 @@ export default function App() {
         >
           <div className="visual-frame">
             <img
-              src="/hero.png"
+              src="/hero.jpeg"
               alt="Clean Software Workspace"
             />
           </div>

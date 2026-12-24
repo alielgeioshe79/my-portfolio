@@ -18,7 +18,7 @@ const projects = [
     details:
       "An automated, intelligent Project Management Assistant built using n8n. Powered by the Google Gemini Chat Model, this AI agent interacts through Telegram to manage online course catalogues, handle communications via Gmail, schedule events in Google Calendar, and perform web searches via SerpApi—all connected to an Airtable backend database.",
     image:
-      "C:\Users\Ali MohamedElgeioshe\Desktop\my-portfolio\Screenshot 2026-12-24 214722.png",
+      "/ai-agent.png",
     tech: ["n8n", "AI Agent", "LLM", "Airtable"],
     github: "https://github.com/alielgeioshe79",
     size: "wide",

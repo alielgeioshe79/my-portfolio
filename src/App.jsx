@@ -306,27 +306,31 @@ export default function App() {
             Have a workflow to automate or a web app to launch? Send me a quick
             message.
           </p>
-          <form
-            className="contact-form"
-            onSubmit={(e) => {
-              e.preventDefault();
-              alert("Message received! Thanks for reaching out.");
-            }}
-          >
-            <div className="form-row">
-              <input type="text" placeholder="Your Name" required />
-              <input type="email" placeholder="Your Email" required />
-            </div>
-            <textarea rows="4" placeholder="Tell me about your project..." required />
-            <motion.button
-              type="submit"
-              className="btn-primary full"
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.97 }}
-            >
-              Send Message
-            </motion.button>
-          </form>
+      <form
+        className="contact-form"
+        action="https://api.web3forms.com/submit"
+        method="POST"
+      >
+        <input type="hidden" name="access_key" value="61b0d9fd-1057-4eab-bad4-89fa47e90241" />
+        <div className="form-row">
+         <input type="text" name="name" placeholder="Your Name" required />
+         <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <textarea
+         name="message"
+         rows="4"
+        placeholder="Tell me about your project..."
+        required
+       />
+       <motion.button
+        type="submit"
+        className="btn-primary full"
+        whileHover={{ scale: 1.02 }}
+        whileTap={{ scale: 0.97 }}
+       >
+        Send Message
+       </motion.button>
+     </form>    
         </motion.div>
       </section>
 

@@ -20,7 +20,7 @@ const projects = [
     image:
       "/ai-agent.png",
     tech: ["n8n", "AI Agent", "LLM", "Airtable"],
-    github: "https://github.com/alielgeioshe79",
+    github: "https://github.com/alielgeioshe79/AI-project-manager-agent",
     size: "wide",
   },
   {

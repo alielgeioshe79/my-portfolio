@@ -11,15 +11,15 @@ import "./App.css";
 const projects = [
   {
     id: 1,
-    tag: "Enterprise ERP • Python & AI",
-    title: "AutoCore AI",
+    tag: "n8n • Airtable • SerpApi",
+    title: " AI Project Manager Agent Workflow",
     summary:
-      "Fleet management & automotive ERP integrating AI dynamic pricing, predictive maintenance, and automated sales lead scoring.",
+      "An n8n-built, Gemini-powered AI Project Management Assistant that operates via Telegram to manage course catalogs, Gmail communications, Google Calendar scheduling, and web searches backed by Airtable.",
     details:
-      "Built a full-scale automotive ERP platform in Python featuring AI-powered dynamic pricing algorithms, predictive maintenance alerts, and automated lead scoring to streamline fleet operations.",
+      "An automated, intelligent Project Management Assistant built using n8n. Powered by the Google Gemini Chat Model, this AI agent interacts through Telegram to manage online course catalogues, handle communications via Gmail, schedule events in Google Calendar, and perform web searches via SerpApi—all connected to an Airtable backend database.",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
-    tech: ["Python", "AI / ML", "Pandas", "Analytics"],
+      "C:\Users\Ali MohamedElgeioshe\Desktop\my-portfolio\Screenshot 2026-12-24 214722.png",
+    tech: ["n8n", "AI Agent", "LLM", "Airtable"],
     github: "https://github.com/alielgeioshe79",
     size: "wide",
   },
